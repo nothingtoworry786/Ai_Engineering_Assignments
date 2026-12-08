@@ -1,0 +1,54 @@
+{
+  "url": "http://localhost:3006/shopping/chat",
+  "requests": [
+    {
+      "title": "Price of MacBook Air?",
+      "body": {
+        "prompt": "Price of MacBook Air?"
+      }
+    },
+    {
+      "title": "Which laptops cost INR 60,000 or less?",
+      "body": {
+        "prompt": "Which laptops cost INR 60,000 or less?"
+      }
+    },
+    {
+      "title": "Is Dell Inspiron available?",
+      "body": {
+        "prompt": "Is Dell Inspiron available?"
+      }
+    },
+    {
+      "title": "Recommend an available 16GB laptop within INR 60,000.",
+      "body": {
+        "prompt": "Recommend an available 16GB laptop within INR 60,000."
+      }
+    },
+    {
+      "title": "Compare ASUS Vivobook with online prices.",
+      "body": {
+        "prompt": "Compare ASUS Vivobook with online prices."
+      }
+    },
+    {
+      "title": "Suggest a laptop and accessories within INR 60,000.",
+      "body": {
+        "prompt": "Suggest a laptop and accessories within INR 60,000."
+      }
+    },
+    {
+      "title": "What is an operating system?",
+      "body": {
+        "prompt": "What is an operating system?"
+      }
+    },
+    {
+      "title": "Empty prompt",
+      "body": {
+        "prompt": ""
+      },
+      "expectStatus": 400
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "url": "http://localhost:3004/helpdesk/chat",
+  "requests": [
+    {
+      "title": "Can I enter the library at 9 PM?",
+      "body": {
+        "prompt": "Can I enter the library at 9 PM?"
+      }
+    },
+    {
+      "title": "When must I pay fees?",
+      "body": {
+        "prompt": "When must I pay fees?"
+      }
+    },
+    {
+      "title": "Is 70% attendance enough?",
+      "body": {
+        "prompt": "Is 70% attendance enough?"
+      }
+    },
+    {
+      "title": "When are exams and fees due?",
+      "body": {
+        "prompt": "When are exams and fees due?"
+      }
+    },
+    {
+      "title": "What is the hostel Wi-Fi password?",
+      "body": {
+        "prompt": "What is the hostel Wi-Fi password?"
+      }
+    },
+    {
+      "title": "Am I guaranteed a scholarship with 9.2 CGPA?",
+      "body": {
+        "prompt": "Am I guaranteed a scholarship with 9.2 CGPA?"
+      }
+    },
+    {
+      "title": "Empty prompt",
+      "body": {
+        "prompt": ""
+      },
+      "expectStatus": 400
+    }
+  ]
+}

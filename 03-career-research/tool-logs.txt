@@ -1,0 +1,11 @@
+POST http://localhost:3003/career/analyze
+[tool request] tavily_search {"query":"backend developer fresher jobs requirement India Node.js Express MongoDB"}
+[tool result] tavily_search status=success
+[tool request] tavily_search {"query":"frontend developer fresher job requirements India skills HTML CSS React"}
+[tool result] tavily_search status=success
+[tool request] tavily_search {"query":"AI Engineer entry level job requirements India 2025 2026"}
+[tool result] tavily_search status=success
+[tool request] tavily_search {"query":"junior backend developer job requirements Germany Node.js"}
+[tool result] tavily_search status=success
+[tool request] tavily_search {"query":"backend developer fresher job openings requirements India Node.js"}
+[tool result] tavily_search status=success

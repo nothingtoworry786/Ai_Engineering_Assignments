@@ -1,0 +1,27 @@
+POST http://localhost:3006/shopping/chat
+[tool executed] search_product {"productName":"MacBook Air"}
+[tool request] search_product {"productName":"MacBook Air"}
+[tool result] search_product status=success
+[tool executed] filter_products {"category":"laptop","maxPrice":60000}
+[tool request] filter_products {"category":"laptop","maxPrice":60000}
+[tool result] filter_products status=success
+[tool executed] check_stock {"productName":"Dell Inspiron"}
+[tool request] check_stock {"productName":"Dell Inspiron"}
+[tool result] check_stock status=success
+[tool executed] filter_products {"category":"laptop","maxPrice":60000,"minRamGB":16}
+[tool request] filter_products {"maxPrice":60000,"category":"laptop","minRamGB":16}
+[tool result] filter_products status=success
+[tool executed] search_product {"productName":"ASUS Vivobook"}
+[tool request] search_product {"productName":"ASUS Vivobook"}
+[tool result] search_product status=success
+[tool request] tavily_search {"query":"ASUS Vivobook 16GB RAM price online India"}
+[tool result] tavily_search status=success
+[tool executed] filter_products {"category":"laptop","maxPrice":60000}
+[tool executed] filter_products {"category":"accessories","maxPrice":60000}
+[tool executed] calculate_total {"items":[{"productName":"ASUS Vivobook","quantity":1},{"productName":"Mechanical Keyboard","quantity":1},{"productName":"Logitech Mouse","quantity":1}],"budget":60000}
+[tool request] filter_products {"category":"laptop","maxPrice":60000}
+[tool request] filter_products {"category":"accessories","maxPrice":60000}
+[tool result] filter_products status=success
+[tool result] filter_products status=success
+[tool request] calculate_total {"budget":60000,"items":[{"productName":"ASUS Vivobook","quantity":1},{"quantity":1,"productName":"Mechanical Keyboard"},{"productName":"Logitech Mouse","quantity":1}]}
+[tool result] calculate_total status=success

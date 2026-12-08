@@ -1,0 +1,19 @@
+POST http://localhost:3004/helpdesk/chat
+[tool executed] get_university_information topic="library" found=true
+[tool request] get_university_information {"topic":"library"}
+[tool result] get_university_information status=success
+[tool executed] get_university_information topic="fees" found=true
+[tool request] get_university_information {"topic":"fees"}
+[tool result] get_university_information status=success
+[tool executed] get_university_information topic="attendance" found=true
+[tool request] get_university_information {"topic":"attendance"}
+[tool result] get_university_information status=success
+[tool executed] get_university_information topic="examination" found=true
+[tool executed] get_university_information topic="fees" found=true
+[tool request] get_university_information {"topic":"examination"}
+[tool request] get_university_information {"topic":"fees"}
+[tool result] get_university_information status=success
+[tool result] get_university_information status=success
+[tool executed] get_university_information topic="scholarship" found=true
+[tool request] get_university_information {"topic":"scholarship"}
+[tool result] get_university_information status=success

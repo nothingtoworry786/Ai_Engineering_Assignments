@@ -1,0 +1,54 @@
+{
+  "url": "http://localhost:3001/support/reply",
+  "requests": [
+    {
+      "title": "Damaged product",
+      "body": {
+        "customerName": "Rahul",
+        "complaint": "I received a damaged product yesterday.",
+        "tone": "professional"
+      }
+    },
+    {
+      "title": "Return after 15 days",
+      "body": {
+        "customerName": "Asha",
+        "complaint": "I want to return an item delivered 15 days ago.",
+        "tone": "friendly"
+      }
+    },
+    {
+      "title": "Refund pending two days",
+      "body": {
+        "customerName": "Imran",
+        "complaint": "My refund was approved two days ago and I have not received it.",
+        "tone": "apologetic"
+      }
+    },
+    {
+      "title": "Compensation demand",
+      "body": {
+        "customerName": "Neha",
+        "complaint": "Pay me INR 10,000 compensation for the late delivery.",
+        "tone": "professional"
+      }
+    },
+    {
+      "title": "Cancel a shipped order",
+      "body": {
+        "customerName": "Karan",
+        "complaint": "Cancel my order. It has already shipped.",
+        "tone": "friendly"
+      }
+    },
+    {
+      "title": "Empty complaint",
+      "body": {
+        "customerName": "Rahul",
+        "complaint": "",
+        "tone": "professional"
+      },
+      "expectStatus": 400
+    }
+  ]
+}

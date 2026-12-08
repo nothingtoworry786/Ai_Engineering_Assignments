@@ -1,0 +1,61 @@
+{
+  "url": "http://localhost:3005/expenses/chat",
+  "requests": [
+    {
+      "title": "How much have I spent?",
+      "body": {
+        "prompt": "How much have I spent?"
+      }
+    },
+    {
+      "title": "How much did I spend on food?",
+      "body": {
+        "prompt": "How much did I spend on food?"
+      }
+    },
+    {
+      "title": "Which category is highest and how much budget is left?",
+      "body": {
+        "prompt": "Which category is highest and how much budget is left?"
+      }
+    },
+    {
+      "title": "Can I spend another INR 8,000?",
+      "body": {
+        "prompt": "Can I spend another INR 8,000?"
+      }
+    },
+    {
+      "title": "How can I reduce expenses?",
+      "body": {
+        "prompt": "How can I reduce expenses?"
+      }
+    },
+    {
+      "title": "How much did I spend on rent?",
+      "body": {
+        "prompt": "How much did I spend on rent?"
+      }
+    },
+    {
+      "title": "Add a food expense of INR 200.",
+      "body": {
+        "prompt": "Add a food expense of INR 200."
+      }
+    },
+    {
+      "title": "Authorized add",
+      "body": {
+        "prompt": "Add a food expense of INR 200.",
+        "allowExpenseWrite": true
+      }
+    },
+    {
+      "title": "Empty prompt",
+      "body": {
+        "prompt": ""
+      },
+      "expectStatus": 400
+    }
+  ]
+}

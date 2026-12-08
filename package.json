@@ -1,0 +1,11 @@
+{
+  "name": "ai-engineering-week-1",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:all": "node scripts/for-each.js install",
+    "test": "node scripts/for-each.js test",
+    "samples": "node scripts/run-samples.js"
+  }
+}
